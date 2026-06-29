@@ -1,0 +1,277 @@
+canonical_identifier: bkk:krp/KR3ep082/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ep082/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 薛案辨疏
+  identifiers:
+    krp: KR3ep082
+  tags:
+    kr-categories: KR3ep
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep082.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep082_000-jc.yaml, hash: 'sha256:e91829b272f29c6c05a3cf2791aac21e4d8d218c939ca0790067bd4144d562f3'}
+  - {seq: 1, filename: KR3ep082_001-jc.yaml, hash: 'sha256:5f842009d64c0a324d07e343b2abbe0e0cea5aa9fa50052671b1fa0fe8594222'}
+  - {seq: 3, filename: KR3ep082_003-jc.yaml, hash: 'sha256:416ae4decb6650030d97a0f0111639a4a9da066cfb8e15e44b2be3ef2efddcd5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep082_000-jc.markers.yaml, hash: 'sha256:ca15ad37fc2350262086d9de5b8880270d9460174b61fbce44b1c687712775dd'}
+  - {seq: 1, role: markers, filename: assets/KR3ep082_001-jc.markers.yaml, hash: 'sha256:f908ec38dec30460b28d213df5d45626276d1d010add7e9d5023bc55a3fbcc73'}
+  - {seq: 3, role: markers, filename: assets/KR3ep082_003-jc.markers.yaml, hash: 'sha256:1399e06e2343cd606d2b7b476d571c01490608fdecccf0f895663c16c1c1ddc1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep082_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 419
+  label: 序一
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep082_jc_000-d3.h1s1
+    span:
+    - front
+    - 419
+    - 700
+  label: 序二
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 37824
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d2
+    span:
+    - body
+    - 2
+    - 8215
+  label: 元氣虧損內傷外感籌症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d3
+    span:
+    - body
+    - 8215
+    - 12579
+  label: 飲食勞倦虧損元氣等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d4
+    span:
+    - body
+    - 12579
+    - 14938
+  label: 脾胃虧損心腹作痛等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d5
+    span:
+    - body
+    - 14938
+    - 17244
+  label: 脾胃虛寒陽氣脫陷等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d6
+    span:
+    - body
+    - 17244
+    - 20723
+  label: 命門火衰不能生土等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d7
+    span:
+    - body
+    - 20723
+    - 24395
+  label: 腎虛火不歸經發熱等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d8
+    span:
+    - body
+    - 24395
+    - 29054
+  label: 脾胃虧損吞酸噯腐等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d9
+    span:
+    - body
+    - 29054
+    - 33289
+  label: 脾胃虧損停食泄瀉等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep082_jc_001-d4d10
+    span:
+    - body
+    - 33289
+    - 37824
+  label: 脾胃虧損停食痢疾等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 37748
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 3460
+  label: 脾胃虧損瘧疾寒熱等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d3
+    span:
+    - body
+    - 3460
+    - 9275
+  label: 脾肺虧損咳嗽痰喘等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d4
+    span:
+    - body
+    - 9275
+    - 15578
+  label: 脾腎虧損頭眩痰氣等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d5
+    span:
+    - body
+    - 15578
+    - 18204
+  label: 肝脾腎虧損頭目耳鼻等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d6
+    span:
+    - body
+    - 18204
+    - 20416
+  label: 脾肺腎虧損大便秘結等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d7
+    span:
+    - body
+    - 20416
+    - 24165
+  label: 脾肺腎虧損小便自遺淋澀等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d8
+    span:
+    - body
+    - 24165
+    - 26790
+  label: 脾腎虧損小便不利肚腹膨脹等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d9
+    span:
+    - body
+    - 26790
+    - 28774
+  label: 脾胃虧損暑濕所傷等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d10
+    span:
+    - body
+    - 28774
+    - 31096
+  label: 脾肺腎虧損虛勞怯弱等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d11
+    span:
+    - body
+    - 31096
+    - 35104
+  label: 脾肺腎虧損遺精白濁吐血便血等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d12
+    span:
+    - body
+    - 35104
+    - 36694
+  label: 肝腎虧損血燥結核等症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep082_jc_003-d5d13
+    span:
+    - body
+    - 36694
+    - 37748
+  label: 肝脾腎虧損下部瘡腫等症
+  type: section
+  level: 2
+hash: sha256:d0d2d83345e6d061e0e7b0a6b5608e8f124f74cfb6cebfa97ba7a0adff000322
