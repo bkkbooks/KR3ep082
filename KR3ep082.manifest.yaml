@@ -16,13 +16,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep082_000.yaml, hash: 'sha256:725713023e45ac78a858007ddb848ef0b0b10b7c64e8c5276677f292f8b1f772'}
-  - {seq: 1, filename: KR3ep082_001.yaml, hash: 'sha256:387156455fed267aa193fc3a1106aeca8181000cf1333891d9a8ef89a008d38c'}
-  - {seq: 3, filename: KR3ep082_003.yaml, hash: 'sha256:9736095fe70f348bef333d5beb37215f3131782f88e992ae5c35dcfcc2d68495'}
+  - {seq: 0, filename: KR3ep082_000.yaml, hash: 'sha256:e91829b272f29c6c05a3cf2791aac21e4d8d218c939ca0790067bd4144d562f3'}
+  - {seq: 1, filename: KR3ep082_001.yaml, hash: 'sha256:5f842009d64c0a324d07e343b2abbe0e0cea5aa9fa50052671b1fa0fe8594222'}
+  - {seq: 3, filename: KR3ep082_003.yaml, hash: 'sha256:416ae4decb6650030d97a0f0111639a4a9da066cfb8e15e44b2be3ef2efddcd5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep082_000.markers.yaml, hash: 'sha256:6e7b2ed6b76730b5e6433cf4be6a7f5817ffa56fd7921ef3d593b0d29fd8a6aa'}
-  - {seq: 1, role: markers, filename: assets/KR3ep082_001.markers.yaml, hash: 'sha256:28dc1acbe8552f07ab89af165429735b014a90fc9bab4d80430b8ed0a680f474'}
-  - {seq: 3, role: markers, filename: assets/KR3ep082_003.markers.yaml, hash: 'sha256:4da8e128ddcb3198dde793fb58a70514e7af312c6e8543e821e45ed67cd3db25'}
+  - {seq: 0, role: markers, filename: assets/KR3ep082_000.markers.yaml, hash: 'sha256:69f3abfc6c462f047f31fb824f156fc25ea20c7ba7c717a8c3ef8b4c3df368ac'}
+  - {seq: 1, role: markers, filename: assets/KR3ep082_001.markers.yaml, hash: 'sha256:234604f5e8171ed052bbdf032e4cecd710afd1a58418265b0746a80511f1e556'}
+  - {seq: 3, role: markers, filename: assets/KR3ep082_003.markers.yaml, hash: 'sha256:244abeb844a7b1395af3be927860181ba242b418d7ee3f3f973a070f363ad792'}
 table_of_contents:
 - ref:
     seq: 0
@@ -274,7 +274,4 @@ table_of_contents:
   label: 肝脾腎虧損下部瘡腫等症
   type: section
   level: 2
-hash: sha256:b5b540d29f39d90f339e38c3e701024fd4cc7ff12f142a335e6444c28602cc3e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ad56f336e9e2b54d1914040fb64b6587785b5c535f14038f5cb0121b756655db
