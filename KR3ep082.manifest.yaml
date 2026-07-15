@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep082/v1
 canonical_location: https://kanripo.org/bkk/KR3ep082/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 薛案辨疏
   identifiers:
@@ -16,13 +16,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep082_000.yaml, hash: 'sha256:e91829b272f29c6c05a3cf2791aac21e4d8d218c939ca0790067bd4144d562f3'}
-  - {seq: 1, filename: KR3ep082_001.yaml, hash: 'sha256:5f842009d64c0a324d07e343b2abbe0e0cea5aa9fa50052671b1fa0fe8594222'}
-  - {seq: 3, filename: KR3ep082_003.yaml, hash: 'sha256:416ae4decb6650030d97a0f0111639a4a9da066cfb8e15e44b2be3ef2efddcd5'}
+  - {seq: 0, filename: KR3ep082_000.yaml, hash: 'sha256:7dc4256de20b937edf18f1d374fee611a53e169c42256980216a2ce3332a06a9'}
+  - {seq: 1, filename: KR3ep082_001.yaml, hash: 'sha256:740fb5eb27d488c19dc17af2793e21fe0f6f531c3a68b665d2a7999139dc655f'}
+  - {seq: 3, filename: KR3ep082_003.yaml, hash: 'sha256:3b8bf2537604f248b15b4f3ccc12e46c3bb8ea5569c73f676c7446ea74907993'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep082_000.markers.yaml, hash: 'sha256:69f3abfc6c462f047f31fb824f156fc25ea20c7ba7c717a8c3ef8b4c3df368ac'}
-  - {seq: 1, role: markers, filename: assets/KR3ep082_001.markers.yaml, hash: 'sha256:234604f5e8171ed052bbdf032e4cecd710afd1a58418265b0746a80511f1e556'}
-  - {seq: 3, role: markers, filename: assets/KR3ep082_003.markers.yaml, hash: 'sha256:244abeb844a7b1395af3be927860181ba242b418d7ee3f3f973a070f363ad792'}
+  - {seq: 0, role: markers, filename: assets/KR3ep082_000.markers.yaml, hash: 'sha256:da68bd910277d75a4a6fd55bf4082e2353f1228bf51a3db4c6ca7ef39e0b6b13'}
+  - {seq: 1, role: markers, filename: assets/KR3ep082_001.markers.yaml, hash: 'sha256:492cf68fde842bbc9cb2d3d7767f7ea8b1649ec00c75a130c8ec0032c01a8484'}
+  - {seq: 3, role: markers, filename: assets/KR3ep082_003.markers.yaml, hash: 'sha256:0523857afc5ef186f0313f65a594336dd4c04f5a023994637975f5594e060a62'}
 table_of_contents:
 - ref:
     seq: 0
@@ -274,4 +274,7 @@ table_of_contents:
   label: 肝脾腎虧損下部瘡腫等症
   type: section
   level: 2
-hash: sha256:ad56f336e9e2b54d1914040fb64b6587785b5c535f14038f5cb0121b756655db
+hash: sha256:acdb2b3134cce001cfa7004d7d16aa6a6b23c401687052cb9e2a78cff1e8feb0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
