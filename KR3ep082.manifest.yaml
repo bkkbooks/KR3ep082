@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep082_000.yaml, hash: 'sha256:7dc4256de20b937edf18f1d374fee611a53e169c42256980216a2ce3332a06a9'}
+  - {seq: 0, filename: KR3ep082_000.yaml, hash: 'sha256:19db91ce9d2fab1c24e6e88e331f50b01cf97fedb837d5e10851469fbd0b8977'}
   - {seq: 1, filename: KR3ep082_001.yaml, hash: 'sha256:740fb5eb27d488c19dc17af2793e21fe0f6f531c3a68b665d2a7999139dc655f'}
   - {seq: 3, filename: KR3ep082_003.yaml, hash: 'sha256:3b8bf2537604f248b15b4f3ccc12e46c3bb8ea5569c73f676c7446ea74907993'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep082_000.markers.yaml, hash: 'sha256:da68bd910277d75a4a6fd55bf4082e2353f1228bf51a3db4c6ca7ef39e0b6b13'}
+  - {seq: 0, role: markers, filename: assets/KR3ep082_000.markers.yaml, hash: 'sha256:afa56c0cac186018b8cae94f81f20af792d0053ba78b79bda596a693dea2f72d'}
   - {seq: 1, role: markers, filename: assets/KR3ep082_001.markers.yaml, hash: 'sha256:492cf68fde842bbc9cb2d3d7767f7ea8b1649ec00c75a130c8ec0032c01a8484'}
   - {seq: 3, role: markers, filename: assets/KR3ep082_003.markers.yaml, hash: 'sha256:0523857afc5ef186f0313f65a594336dd4c04f5a023994637975f5594e060a62'}
 table_of_contents:
@@ -28,7 +28,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep082_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 419
   label: 序一
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep082_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 419
     - 700
   label: 序二
@@ -274,7 +274,7 @@ table_of_contents:
   label: 肝脾腎虧損下部瘡腫等症
   type: section
   level: 2
-hash: sha256:acdb2b3134cce001cfa7004d7d16aa6a6b23c401687052cb9e2a78cff1e8feb0
+hash: sha256:d83994902f2355a2ed0403e94d8cb75f05bd383ecca32b8b1d1c5193c28391f0
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
